@@ -1,0 +1,2 @@
+kagglehub
+requests beautifulsoup4 pandas
