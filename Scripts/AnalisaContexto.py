@@ -11,9 +11,7 @@ nltk.download('stopwords')
 
 
 # Função que retorna o PCA = autovetor, autovalor, matriz M (melhor matriz com 1 pincel)
-def pca1(A, erro=1e-10):
-    
-    C = np.dot(A.T, A)
+def pca1(C, erro=1e-10):
     
     # 2. Método da Potência (com as correções do loop)
     n_features = C.shape[0]
@@ -33,7 +31,7 @@ def pca1(A, erro=1e-10):
     
     # 3. Calculando os "Ingredientes" (Projeção dos dados no autovetor)
     # Equivalente ao: ingredientes = autovetor' * A
-    ingredientes = np.dot(A, autovetor)
+    ingredientes = np.dot(C, autovetor)
     
     # 4. Calculando a Matriz M (Reconstrução do PCA 1)
     # Equivalente ao: M = autovetor * ingredientes'
@@ -50,23 +48,25 @@ def extrair_componentes(A, k):
     Roda o PCA múltiplas vezes, aplicando a deflação A = A - M
     diretamente na matriz de textos, conforme a teoria do professor.
     """
+    C = np.dot(A.T, A)
+
     print(f"Extraindo {k} eixos deflacionando a Matriz de dados (Estilo SVD)...")
     autovalores = []
     autovetores = []
     
     # Cópia para não destruir o dataset original na memória
-    A_atual = A.copy() 
+    C_atual = C.copy() 
     
     for i in range(k):
         # Chama a sua função base
-        autovetor, autovalor, M = pca1(A_atual)
+        autovetor, autovalor, M = pca1(C_atual)
         
         autovalores.append(autovalor)
         autovetores.append(autovetor)
         
         # A Mágica da Deflação do Professor
         # Subtraímos a matriz M (o contexto recém-descoberto) da base de textos!
-        A_atual = A_atual - M
+        C_atual = C_atual - M
         
     return np.array(autovalores), np.array(autovetores)
 # ==========================================
@@ -100,11 +100,10 @@ def inicializar_motor():
     ##########################
     print("3. Centralizando dados e calculando Covariância...")
     A = dados.copy() # Matriz de dados (documentos x palavras)
-    C = np.dot(A.T, A) # Matriz de covariancia -> C = A^T * A (palavras x palavras)
     
     print("4. Mapeando o Espaço Latente...")
     componentes = 35
-    _, matriz_componentes = extrair_componentes(C, k=componentes)
+    _, matriz_componentes = extrair_componentes(A, k=componentes)
     
     print("5. Projetando os documentos históricos no novo espaço...")
     # Operação matricial de projeção: Documentos * Matriz de Autovetores Transposta

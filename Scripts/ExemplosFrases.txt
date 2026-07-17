@@ -1,0 +1,59 @@
+SAUDE
+
+O Ministério da Saúde anunciou a ampliação da campanha de vacinação contra a gripe neste inverno.
+Pesquisadores identificaram um novo tratamento que reduz os sintomas da enxaqueca crônica.
+Hospitais da rede pública relatam aumento nos casos de dengue nas últimas semanas.
+
+AGRO
+
+4. A safra de soja deste ano deve bater recorde histórico, segundo a Conab.
+5. Produtores rurais enfrentam prejuízos após a seca prolongada atingir o Centro-Oeste.
+6. O governo anunciou uma nova linha de crédito para pequenos agricultores familiares.
+
+EDUCACAO
+
+7. O Enem deste ano registrou o maior número de inscritos da última década.
+8. Universidades federais anunciam expansão de vagas em cursos de tecnologia.
+9. Estudo revela que a evasão escolar aumentou entre alunos do ensino médio.
+
+TECNOLOGIA
+
+10. A empresa lançou um novo aplicativo de mensagens com foco em privacidade.
+11. Uma falha de segurança expôs dados de milhões de usuários de uma rede social.
+12. Startups brasileiras recebem investimento recorde em inteligência artificial.
+
+FAMOSOS
+
+13. A atriz anunciou o lançamento de seu novo filme durante entrevista exclusiva.
+14. O cantor surpreendeu fãs ao anunciar turnê internacional para o próximo ano.
+15. Um casal de famosos confirmou o fim do relacionamento após anos juntos.
+
+ESPORTE
+
+16. O time conquistou o título do campeonato após vitória nos pênaltis.
+17. O atleta brasileiro quebrou o recorde nacional dos 100 metros rasos.
+18. A seleção convocou novos jogadores para os próximos amistosos internacionais.
+
+CIENCIA
+
+19. Astrônomos descobriram um novo exoplaneta com potencial para abrigar água líquida.
+20. Cientistas conseguiram mapear com precisão inédita uma nova espécie de bactéria.
+21. Uma equipe de pesquisadores publicou estudo sobre o degelo das geleiras na Antártida.
+
+POLITICA
+
+22. O Congresso aprovou em votação apertada o novo projeto de reforma tributária.
+23. O prefeito anunciou pacote de medidas para melhorar o transporte público na capital.
+24. Parlamentares discutem mudanças na legislação eleitoral para as próximas eleições.
+
+ECONOMIA
+
+25. O dólar fechou em queda após decisão do Banco Central sobre a taxa de juros.
+26. A inflação de junho ficou abaixo do esperado pelo mercado financeiro.
+27. Empresas do setor varejista relatam queda nas vendas durante o primeiro trimestre.
+
+MISTURADOS
+
+28. Um estudo aponta que o uso excessivo de redes sociais pode afetar a saúde mental de adolescentes. (SAUDE vs TECNOLOGIA vs EDUCACAO)
+29. O governo anunciou investimento bilionário em pesquisa científica para o setor agrícola. (AGRO vs CIENCIA vs POLITICA) *************
+30. Um ex-atleta famoso lançou uma linha de suplementos alimentares voltada para o público jovem. (FAMOSOS vs ESPORTE vs SAUDE)
