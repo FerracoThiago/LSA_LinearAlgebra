@@ -7,7 +7,7 @@ LIMITE_POR_CATEGORIA = 250
 def unificar_e_padronizar_csvs():
     print("=== Iniciando a Unificação e Balanceamento dos Datasets ===")
     
-    # 1. Carregar e tratar o dataset antigo
+    # Carregar e tratar o dataset antigo
     arquivo_antigo = "Historico_de_materias.csv"
  
     
@@ -22,7 +22,7 @@ def unificar_e_padronizar_csvs():
         print(f"[Aviso] Arquivo antigo '{arquivo_antigo}' não encontrado.")
         df_antigo_filtrado = pd.DataFrame(columns=['titulo', 'texto', 'categoria', 'url'])
 
-    # 2. Lista de arquivos novos e misturados que você gerou
+    # Lista de arquivos novos e misturados que você gerou
     arquivos_novos = [
         "dataset_expansao_topicos1.csv",
         "dataset_expansao_topicos.csv",
@@ -46,7 +46,7 @@ def unificar_e_padronizar_csvs():
         else:
             print(f"[Erro] Arquivo novo '{arquivo}' não encontrado. Pulando...")
 
-    # 3. Concatena todo mundo em um blocão bruto na memória
+    # Concatena todo mundo em um blocão bruto na memória
     df_bruto = pd.concat(lista_dfs, ignore_index=True)
     
     # Limpezas básicas de segurança (remover nulos, duplicados e padronizar escrita)
@@ -55,7 +55,7 @@ def unificar_e_padronizar_csvs():
     df_bruto.drop_duplicates(subset=['texto'], inplace=True)
     df_bruto.drop_duplicates(subset=['url'], inplace=True)
     
-    # 4. O Coração da Solução: Limitação e Amostragem Balanceada
+    # O Coração da Solução: Limitação e Amostragem Balanceada
     print(f"\n=== Balanceando os dados (Teto máximo: {LIMITE_POR_CATEGORIA} por categoria) ===")
     
     dfs_balanceados = []
@@ -79,7 +79,7 @@ def unificar_e_padronizar_csvs():
     # Embaralha o dataset final para que os blocos de categorias não fiquem colados
     df_final = df_final.sample(frac=1, random_state=42).reset_index(drop=True)
 
-    # 5. Salva a base perfeitamente lapidada
+    # Salva a base perfeitamente lapidada
     arquivo_saida = "dataset_final_computacao_cientifica.csv"
     df_final.to_csv(arquivo_saida, index=False, encoding="utf-8")
     
